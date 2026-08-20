@@ -1,0 +1,11 @@
+streamlit
+huggingface_hub
+python-dotenv
+pillow
+opencv-python-headless
+numpy
+torch
+torchvision
+transformers>=4.39.2,<5
+librosa
+SpeechRecognition
